@@ -1,0 +1,65 @@
+{
+  "accuracy": 0.6722222222222223,
+  "precision": 0.5454545454545454,
+  "recall": 0.38095238095238093,
+  "f1_score": 0.4485981308411215,
+  "roc_auc": 0.694953194953195,
+  "confusion_matrix": [
+    [
+      194,
+      40
+    ],
+    [
+      78,
+      48
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.7132352941176471,
+      "recall": 0.8290598290598291,
+      "f1-score": 0.766798418972332,
+      "support": 234.0
+    },
+    "1": {
+      "precision": 0.5454545454545454,
+      "recall": 0.38095238095238093,
+      "f1-score": 0.4485981308411215,
+      "support": 126.0
+    },
+    "accuracy": 0.6722222222222223,
+    "macro avg": {
+      "precision": 0.6293449197860963,
+      "recall": 0.6050061050061051,
+      "f1-score": 0.6076982749067268,
+      "support": 360.0
+    },
+    "weighted avg": {
+      "precision": 0.6545120320855615,
+      "recall": 0.6722222222222223,
+      "f1-score": 0.6554283181264083,
+      "support": 360.0
+    }
+  },
+  "training_rows": 1440,
+  "testing_rows": 360,
+  "features": [
+    "Machine_ID",
+    "Air_Temperature_C",
+    "Process_Temperature_C",
+    "Rotational_Speed_RPM",
+    "Torque_Nm",
+    "Tool_Wear_Min",
+    "Air_Temperature_C_Rolling_Baseline",
+    "Air_Temperature_C_Rolling_Deviation",
+    "Process_Temperature_C_Rolling_Baseline",
+    "Process_Temperature_C_Rolling_Deviation",
+    "Rotational_Speed_RPM_Rolling_Baseline",
+    "Rotational_Speed_RPM_Rolling_Deviation",
+    "Torque_Nm_Rolling_Baseline",
+    "Torque_Nm_Rolling_Deviation",
+    "Tool_Wear_Min_Rolling_Baseline",
+    "Tool_Wear_Min_Rolling_Deviation",
+    "Temperature_Difference_C"
+  ]
+}
