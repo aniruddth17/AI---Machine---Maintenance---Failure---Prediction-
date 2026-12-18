@@ -1,0 +1,5 @@
+Type,Air temperature [K],Process temperature [K],Rotational speed [rpm],Torque [Nm],Tool wear [min],Machine age [years],Daily operating hours,Last maintenance [days],Load percentage [%],Failure Probability,Risk Level,Predicted Failure
+Lathe Machine,300.0,309.5,1450,38.0,105,4,10.0,24,64.0,1.76,Low Risk,0
+CNC Milling Center,300.5,311.8,1900,45.0,135,4,15.0,35,76.0,0.62,Low Risk,0
+Multi-Axis CNC Machine,300.8,313.0,2200,50.0,155,5,16.5,42,84.0,23.2,Low Risk,0
+Hydraulic Press,300.0,310.5,1100,58.0,125,6,13.0,36,80.0,35.95,Low Risk,0
